@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patil Events | Luxury Celebrations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .calligraphy { font-family: 'Pinyon Script', cursive; }
+        body { font-family: 'Inter', sans-serif; background: #0a0a0a; color: white; }
+        
+        /* The Circular Navbar Notch */
+        .nav-circle {
+            width: 100px;
+            height: 100px;
+            background: #0a0a0a;
+            border-radius: 50%;
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 50;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), #0a0a0a);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center relative">
+            <div class="flex space-x-8 text-sm uppercase tracking-widest font-light">
+                <a href="#" class="hover:text-gold-400 transition">Home</a>
+                <a href="./wed.html" class="hover:text-gold-400 transition">Wedding</a>
+            </div>
+            
+            <!-- Circular Space for Logo -->
+            <div class="nav-circle">
+                <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
+                    <span class="text-[10px] uppercase opacity-50">Logo</span>
+                </div>
+            </div>
+
+            <div class="flex space-x-8 text-sm uppercase tracking-widest font-light">
+                <a href="#" class="hover:text-gold-400 transition">Services</a>
+                <a href="#" class="hover:text-gold-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <!-- Background Image (Event Focus) -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://3sixtyinsights.com/wp-content/uploads/2022/01/corporate-meeting.jpg" 
+                 alt="Grand Ballroom" 
+                 class="w-full h-full object-cover scale-110 animate-[pulse_10s_infinite]">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <!-- Content Overlay -->
+        <div class="relative z-10 text-center px-4">
+            <h2 class="text-white/70 uppercase tracking-[0.5em] text-sm mb-4 opacity-0 animate-[fadeInUp_1s_ease_forwards]">
+                Exquisite Moments
+            </h2>
+            
+            <!-- Overlapping Calligraphy -->
+            <div class="relative inline-block">
+                <h1 class="text-6xl md:text-9xl font-light tracking-tighter opacity-0 animate-[fadeInUp_1.2s_ease_0.3s_forwards]">
+                    NIKX <span class="text-white/70">EVENTS</span>
+                </h1>
+                <!-- <span class="calligraphy absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-7xl md:text-8xl text-yellow-500/80 drop-shadow-2xl whitespace-nowrap opacity-0 animate-[scaleIn_1.5s_ease_0.6s_forwards]">
+                    NIKX EVENTS
+                </span> -->
+            </div>
+
+            <p class="mt-8 max-w-lg mx-auto text-white/50 font-light leading-relaxed opacity-0 animate-[fadeInUp_1.4s_ease_0.9s_forwards]">
+                Crafting weddings and corporate galas that leave a legacy of elegance. 
+                Experience the art of celebration.
+            </p>
+
+            <button class="mt-10 px-8 py-3 border border-white/20 hover:bg-white hover:text-black transition-all duration-500 uppercase tracking-widest text-xs opacity-0 animate-[fadeInUp_1.6s_ease_1.2s_forwards]">
+                View Our Portfolio
+            </button>
+        </div>
+    </section>
+    <!-- CORPORATE SECTION -->
+<section class="relative min-h-screen bg-[#0a0a0a] py-24 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- 1st & 2nd Part: Title and Paragraph -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-20">
+            <div class="space-y-6">
+                <h2 class="text-4xl md:text-5xl font-light leading-tight tracking-tight text-white">
+                    Corporate Event <br/> 
+                    <span class="text-yellow-500 font-semibold">Management Company in Pune</span>
+                </h2>
+                <div class="w-20 h-1 bg-yellow-500"></div>
+            </div>
+            
+            <div class="text-white/60 text-lg leading-relaxed font-light">
+                <p>
+                    From high-stakes board meetings to grand annual galas, Patil Events redefines corporate hospitality in Pune. We blend precision logistics with creative flair, ensuring your brand identity is woven into every detail of the experience.
+                </p>
+                <p class="mt-4">
+                    Our team handles everything from venue scouting in Hinjewadi to technical production in Magarpatta, delivering seamless execution that lets you focus on your guests.
+                </p>
+            </div>
+        </div>
+
+        <!-- 3rd Part: Horizontal Image Carousel (Auto-scroll) -->
+        <div class="relative overflow-hidden w-full py-10">
+            <div class="flex space-x-6 animate-[scroll_30s_linear_infinite] hover:[animation-play-state:paused]">
+                <!-- Duplicate images to create seamless loop -->
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=600" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Conference">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Seminar">
+                <img src="https://www.4foreverything.com/uploads/images/1706520513_1cd3b33e1cf03a58d033.jpg" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Stage Setup">
+                <img src="https://www.thetamarindtree.in/wp-content/uploads/2024/09/SAL04106-1500x1000.jpg" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Awards Night">
+                <!-- Loop duplicates -->
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=600" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Conference">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600" class="w-80 h-60 object-cover rounded-lg filter grayscale hover:grayscale-0 transition duration-500" alt="Seminar">
+            </div>
+        </div>
+
+        <!-- 4th Part: Overlapping Scroll-Based Video Container -->
+        <div class="relative mt-20 h-[60vh] w-full overflow-hidden rounded-2xl group">
+            <div class="absolute inset-0 bg-black/40 z-10 group-hover:bg-transparent transition duration-700"></div>
+            <!-- Using a Placeholder Video Loop -->
+            <video 
+                autoplay 
+                muted 
+                loop 
+                playsinline 
+                class="w-full h-full object-cover scale-110 group-hover:scale-100 transition duration-[2s]">
+                <source src="https://www.pexels.com/download/video/32839117/" type="video/mp4">
+            </video>
+            
+            <!-- Floating Text over Video -->
+            <div class="absolute bottom-10 left-10 z-20">
+                <h3 class="calligraphy text-5xl text-yellow-500">Premium Execution</h3>
+                <p class="text-white text-xs uppercase tracking-widest mt-2">Scale & Sophistication</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Carousel Animation */
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(calc(-320px * 4)); } /* Adjust based on image width + gap */
+    }
+</style>
+
+<!-- HORIZONTAL SCROLL WRAPPER -->
+<div id="scroll-wrapper" class="relative bg-black" style="height: 600vh;">
+    <!-- Sticky Container -->
+    <div class="sticky top-0 h-screen w-full overflow-hidden">
+        
+        <!-- The Horizontal Track (The moving part) -->
+        <div id="horizontal-track" class="flex h-full w-[600vw] transition-transform duration-75 ease-out">
+            
+            <!-- SERVICE 1 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center border-r border-white/5">
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 01</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Product <br> <span class="calligraphy text-yellow-500 lowercase">Launches</span></h2>
+                </div>
+            </section>
+
+            <!-- SERVICE 2 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center border-r border-white/5">
+                <img src="https://lasercrystal.co.uk/wp-content/uploads/2022/06/how-to-host-an-awards-ceremony.webp" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 02</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Award <br> <span class="calligraphy text-yellow-500 lowercase">Ceremonies</span></h2>
+                </div>
+            </section>
+
+            <!-- SERVICE 3 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center border-r border-white/5">
+                <img src="https://meetingtomorrow.com/wp-content/uploads/2019/08/What-Size-Projector-Screen-For-Events.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 03</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Conferences <br> <span class="calligraphy text-yellow-500 lowercase">& Seminars</span></h2>
+                </div>
+            </section>
+
+            <!-- SERVICE 4 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center border-r border-white/5">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 04</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Team <br> <span class="calligraphy text-yellow-500 lowercase">Retreats</span></h2>
+                </div>
+            </section>
+
+            <!-- SERVICE 5 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center border-r border-white/5">
+                <img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 05</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Board <br> <span class="calligraphy text-yellow-500 lowercase">Meetings</span></h2>
+                </div>
+            </section>
+
+            <!-- SERVICE 6 -->
+            <section class="w-screen h-full flex-shrink-0 relative flex items-center justify-center">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40">
+                <div class="relative z-10 text-center px-6">
+                    <span class="text-yellow-500 tracking-[0.3em] uppercase text-sm mb-4 block">Service 06</span>
+                    <h2 class="text-6xl md:text-8xl font-bold uppercase tracking-tighter text-white">Expos & <br> <span class="calligraphy text-yellow-500 lowercase">Exhibitions</span></h2>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</div>
+
+<script>
+    const wrapper = document.getElementById('scroll-wrapper');
+    const track = document.getElementById('horizontal-track');
+
+    window.addEventListener('scroll', () => {
+        const wrapperTop = wrapper.offsetTop;
+        const wrapperHeight = wrapper.offsetHeight;
+        const scrollPos = window.pageYOffset;
+
+        // Calculate if we are inside the horizontal section
+        if (scrollPos >= wrapperTop && scrollPos <= (wrapperTop + wrapperHeight - window.innerHeight)) {
+            const scrollDistance = scrollPos - wrapperTop;
+            const scrollPercentage = (scrollDistance / (wrapperHeight - window.innerHeight)) * 100;
+            
+            // Move the track based on vertical scroll percentage
+            // Since we have 6 slides, we need to move it from 0% to -83.33% (approx)
+            // But we can just use the calculated percentage to move 100vw * 5
+            track.style.transform = `translateX(-${(scrollPercentage * 0.8333)}%)`;
+        }
+    });
+</script>
+
+<!-- WHY CHOOSE NIKX SECTION -->
+<section class="bg-[#0a0a0a] py-24 px-6 relative overflow-hidden">
+    <!-- Subtle Background Element -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-yellow-500/5 rounded-full blur-[120px]"></div>
+    
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-white/10 pb-8">
+            <div class="max-w-2xl">
+                <span class="text-yellow-500 tracking-[0.4em] uppercase text-xs mb-4 block font-semibold">The NikX Edge</span>
+                <h2 class="text-5xl md:text-7xl font-light text-white tracking-tighter">
+                    Why choose <br> <span class="font-bold">NikX Events?</span>
+                </h2>
+            </div>
+            <p class="text-white/40 max-w-xs text-right mt-6 md:mt-0 font-light italic">
+                "Where Pune's corporate vision meets world-class execution."
+            </p>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Card 1: Local Mastery -->
+            <div class="group p-8 border border-white/10 bg-white/5 backdrop-blur-sm rounded-2xl hover:border-yellow-500/50 transition-all duration-500">
+                <div class="text-yellow-500 text-4xl mb-6 font-bold opacity-20 group-hover:opacity-100 transition-opacity">01</div>
+                <h3 class="text-2xl font-semibold text-white mb-4">Pune's Local DNA</h3>
+                <p class="text-white/60 leading-relaxed font-light">
+                    Deep-rooted connections with Pune's premier venues—from the tech hubs of Hinjewadi to the luxury corridors of Koregaon Park. We navigate local logistics so you don't have to.
+                </p>
+            </div>
+
+            <!-- Card 2: Tech-Driven Events -->
+            <div class="group p-8 border border-white/10 bg-white/5 backdrop-blur-sm rounded-2xl hover:border-yellow-500/50 transition-all duration-500 md:translate-y-12">
+                <div class="text-yellow-500 text-4xl mb-6 font-bold opacity-20 group-hover:opacity-100 transition-opacity">02</div>
+                <h3 class="text-2xl font-semibold text-white mb-4">Modern Innovation</h3>
+                <p class="text-white/60 leading-relaxed font-light">
+                    We don't just host; we innovate. Using AI-driven guest management and state-of-the-art AV setups, we ensure your corporate event is a tech-forward experience.
+                </p>
+            </div>
+
+            <!-- Card 3: Precise Planning -->
+            <div class="group p-8 border border-white/10 bg-white/5 backdrop-blur-sm rounded-2xl hover:border-yellow-500/50 transition-all duration-500">
+                <div class="text-yellow-500 text-4xl mb-6 font-bold opacity-20 group-hover:opacity-100 transition-opacity">03</div>
+                <h3 class="text-2xl font-semibold text-white mb-4">Precision Logistics</h3>
+                <p class="text-white/60 leading-relaxed font-light">
+                    Our 'zero-error' policy ensures that timelines are met with military precision. From catering sync to stage cues, every second is choreographed.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Big Calligraphy Overlay Background -->
+        <div class="mt-32 text-center relative">
+            <h4 class="calligraphy text-8xl md:text-[12rem] text-white/[0.03] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap select-none">
+                Excellence Delivered
+            </h4>
+            
+            <div class="relative z-10 pt-20">
+                <p class="text-white/80 text-xl md:text-2xl font-light mb-8">Ready to elevate your next corporate gathering?</p>
+                <button class="px-12 py-4 bg-yellow-500 text-black font-bold uppercase tracking-widest hover:bg-white transition-colors duration-300 rounded-full">
+                    Consult Our Experts
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="bg-black py-32 px-6 relative overflow-hidden h-screen flex items-center justify-center">
+    
+    <!-- Central Container (Acts as the anchor for all orbits) -->
+    <div class="relative flex items-center justify-center w-full max-w-7xl h-full">
+        
+        <!-- --- CENTRE CIRCLE --- -->
+        <div class="relative w-64 h-64 md:w-96 md:h-96 border border-white/10 rounded-full flex items-center justify-center text-center bg-black/50 backdrop-blur-xl z-50 shadow-[0_0_50px_rgba(234,179,8,0.1)]">
+            <div class="p-6">
+                <span class="text-yellow-500 tracking-[0.4em] uppercase text-[10px] mb-3 block font-bold">Voices of Success</span>
+                <h2 class="text-3xl md:text-5xl font-light text-white tracking-tighter">
+                    Our <br> <span class="font-bold">Testimonials</span>
+                </h2>
+                <div class="w-12 h-1 bg-yellow-500 mx-auto mt-6"></div>
+            </div>
+        </div>
+
+        <!-- --- THE ORBITING AVATARS --- -->
+        <!-- Each div starts at the center and is pushed out via the 'orbit' animation -->
+        
+        <!-- Testimonial 1 -->
+        <div class="absolute testimonial-orbit orbit-1 group">
+            <div class="avatar-box">
+                <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=150" alt="Rahul" class="avatar-img">
+                <div class="testimonial-popup">
+                    <p class="text-white font-bold text-sm">Rahul Sharma</p>
+                    <p class="text-yellow-500 text-[10px] uppercase mb-2">Infosys Pune</p>
+                    <p class="text-white/70 text-xs italic">"Flawless execution at our Hinjewadi campus gala."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="absolute testimonial-orbit orbit-2 group">
+            <div class="avatar-box">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150" alt="Priya" class="avatar-img">
+                <div class="testimonial-popup">
+                    <p class="text-white font-bold text-sm">Priya Patel</p>
+                    <p class="text-yellow-500 text-[10px] uppercase mb-2">Tata Motors</p>
+                    <p class="text-white/70 text-xs italic">"The most innovative event partner in Pune."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="absolute testimonial-orbit orbit-3 group">
+            <div class="avatar-box">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150" alt="Aditya" class="avatar-img">
+                <div class="testimonial-popup">
+                    <p class="text-white font-bold text-sm">Aditya Singh</p>
+                    <p class="text-yellow-500 text-[10px] uppercase mb-2">Bajaj Auto</p>
+                    <p class="text-white/70 text-xs italic">"Military-grade precision and planning."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="absolute testimonial-orbit orbit-4 group">
+            <div class="avatar-box">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150" alt="Vikram" class="avatar-img">
+                <div class="testimonial-popup">
+                    <p class="text-white font-bold text-sm">Vikram Rao</p>
+                    <p class="text-yellow-500 text-[10px] uppercase mb-2">Tech Mahindra</p>
+                    <p class="text-white/70 text-xs italic">"Redefined our brand experience entirely."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 5 -->
+        <div class="absolute testimonial-orbit orbit-5 group">
+            <div class="avatar-box">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150" alt="Suresh" class="avatar-img">
+                <div class="testimonial-popup">
+                    <p class="text-white font-bold text-sm">Suresh Das</p>
+                    <p class="text-yellow-500 text-[10px] uppercase mb-2">Symbiosis</p>
+                    <p class="text-white/70 text-xs italic">"Professional, creative, and energetic team."</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<style>
+    /* 1. Base Avatar Styles */
+    .avatar-box {
+        width: 80px;
+        height: 80px;
+        position: relative;
+        cursor: pointer;
+        transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    @media (min-width: 768px) {
+        .avatar-box { width: 110px; height: 110px; }
+    }
+
+    .avatar-img {
+        width: 100%;
+        height: 100%;
+        object-cover: cover;
+        border-radius: 50%;
+        border: 2px solid rgba(255,255,255,0.1);
+        filter: grayscale(100%);
+        transition: all 0.5s ease;
+    }
+
+    .group:hover .avatar-img {
+        filter: grayscale(0%);
+        border-color: #eab308; /* Yellow-500 */
+        box-shadow: 0 0 30px rgba(234, 179, 8, 0.4);
+    }
+
+    .group:hover .avatar-box {
+        transform: scale(1.3);
+        z-index: 100;
+    }
+
+    /* 2. THE ORBIT KEYFRAME 
+       It starts by rotating the DIV, moving it OUT (translateX), 
+       then rotating it BACK so the image stays upright. */
+    @keyframes orbit {
+        from { transform: rotate(var(--rotation-start)) translateX(var(--orbit-dist)) rotate(calc(-1 * var(--rotation-start))); }
+        to { transform: rotate(calc(var(--rotation-start) + 360deg)) translateX(var(--orbit-dist)) rotate(calc(-1 * (var(--rotation-start) + 360deg))); }
+    }
+
+    .testimonial-orbit {
+        --orbit-dist: 180px; /* Mobile Distance */
+        animation: orbit linear infinite;
+        animation-duration: 25s;
+    }
+
+    @media (min-width: 768px) {
+        .testimonial-orbit { --orbit-dist: 350px; } /* Desktop Distance */
+    }
+
+    /* 3. Pause on Hover */
+    section:hover .testimonial-orbit {
+        animation-play-state: paused;
+    }
+
+    /* 4. Starting Positions (Spread them out 360/5 = 72 degrees each) */
+    .orbit-1 { --rotation-start: 0deg; animation-duration: 30s; }
+    .orbit-2 { --rotation-start: 72deg; animation-duration: 30s; }
+    .orbit-3 { --rotation-start: 144deg; animation-duration: 30s; }
+    .orbit-4 { --rotation-start: 216deg; animation-duration: 30s; }
+    .orbit-5 { --rotation-start: 288deg; animation-duration: 30s; }
+
+    /* 5. POPUP BOX */
+    .testimonial-popup {
+        position: absolute;
+        bottom: 120%;
+        left: 50%;
+        transform: translateX(-50%) translateY(10px);
+        width: 220px;
+        background: rgba(10, 10, 10, 0.95);
+        border: 1px solid rgba(234, 179, 8, 0.3);
+        padding: 15px;
+        border-radius: 12px;
+        backdrop-filter: blur(10px);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.4s ease;
+        text-align: center;
+        pointer-events: none;
+    }
+
+    .group:hover .testimonial-popup {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(-50%) translateY(0);
+    }
+</style>
+
+
+    <!-- CUSTOM ANIMATIONS -->
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+            to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+        }
+    </style>
+
+<!-- FINAL CTA SECTION -->
+<section class="bg-black py-32 px-6 relative overflow-hidden">
+    <!-- Background Decor -->
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-yellow-500/10 rounded-full blur-[120px]"></div>
+    
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+        <!-- The Motivational Sentence -->
+        <h2 class="text-4xl md:text-7xl font-light text-white tracking-tighter leading-tight mb-8">
+            Don’t just host an event. <br>
+            <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-yellow-500 to-yellow-200 animate-shimmer">
+                Start a Legacy.
+            </span>
+        </h2>
+        
+        <p class="text-white/50 text-lg md:text-xl font-light mb-12 max-w-2xl mx-auto leading-relaxed">
+            From the first blueprint to the final applause, NikX Events transforms your corporate vision into Pune’s most talked-about reality.
+        </p>
+
+        <!-- The Button -->
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+            <a href="https://wa.me/yournumber" target="_blank" class="group relative px-10 py-5 bg-yellow-500 text-black font-bold uppercase tracking-[0.2em] text-xs rounded-full overflow-hidden transition-all duration-500 hover:bg-white hover:shadow-[0_0_40px_rgba(234,179,8,0.5)]">
+                <span class="relative z-10">Secure Your Date</span>
+                <!-- Button Glow Effect -->
+                <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:animate-shine"></div>
+            </a>
+            
+            <button class="text-white/70 uppercase tracking-widest text-[10px] border-b border-white/20 pb-1 hover:text-yellow-500 hover:border-yellow-500 transition-all duration-300">
+                Download Portfolio (PDF)
+            </button>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Shimmering Text Animation */
+    @keyframes shimmer {
+        0% { background-position: -200% center; }
+        100% { background-position: 200% center; }
+    }
+    .animate-shimmer {
+        background-size: 200% auto;
+        animation: shimmer 5s linear infinite;
+    }
+
+    /* Button Shine Animation */
+    @keyframes shine {
+        100% { transform: translateX(100%); }
+    }
+    .animate-shine {
+        animation: shine 0.8s ease-in-out;
+    }
+</style>
+    
+<!-- FOOTER SECTION -->
+<footer class="bg-[#050505] pt-20 pb-10 px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            
+            <!-- Brand Column -->
+            <div class="col-span-1 md:col-span-1">
+                <h3 class="text-2xl font-bold tracking-tighter text-white mb-6">
+                    NikX <span class="text-yellow-500">Events</span>
+                </h3>
+                <p class="text-white/40 text-sm leading-relaxed mb-6">
+                    Redefining corporate excellence in Pune through precision planning and modern innovation.
+                </p>
+                <div class="flex space-x-4">
+                    <!-- Social Icons (Placeholders) -->
+                    <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-yellow-500 hover:text-black transition-all">
+                        <span class="text-xs uppercase">In</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-yellow-500 hover:text-black transition-all">
+                        <span class="text-xs uppercase">Ig</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-widest text-xs">Navigation</h4>
+                <ul class="space-y-4 text-sm text-white/50">
+                    <li><a href="#" class="hover:text-yellow-500 transition">Corporate Services</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Our Process</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Testimonials</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-widest text-xs">Offerings</h4>
+                <ul class="space-y-4 text-sm text-white/50">
+                    <li><a href="#" class="hover:text-yellow-500 transition">Product Launches</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Award Galas</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Board Summits</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition">Tech Expos</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-widest text-xs">Get in Touch</h4>
+                <ul class="space-y-6">
+                    <li class="flex flex-col">
+                        <span class="text-[10px] text-white/30 uppercase tracking-widest mb-1">Direct Line</span>
+                        <a href="tel:+917821073698" class="text-white hover:text-yellow-500 transition text-lg">+91 78210 73698</a>
+                    </li>
+                    <li class="flex flex-col">
+                        <span class="text-[10px] text-white/30 uppercase tracking-widest mb-1">Office</span>
+                        <span class="text-white/60 text-sm">Pune, Maharashtra, India</span>
+                    </li>
+                    <!-- High-Contrast WhatsApp Link -->
+                    <li>
+                        <a href="https://wa.me/917821073698?text=Hi%20NikX%20Events,%20I'd%20like%20to%20discuss%20a%20corporate%20event." 
+                           class="inline-flex items-center space-x-3 bg-green-600/10 text-green-500 px-4 py-2 rounded-lg border border-green-600/20 hover:bg-green-600 hover:text-white transition-all duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.432h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            <span class="text-sm font-bold">WhatsApp Expert</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="pt-8 border-t border-white/5 flex flex-col md:row justify-between items-center">
+            <p class="text-white/20 text-[10px] uppercase tracking-[0.2em] mb-4 md:mb-0">
+                &copy; 2026 NikX Events. Developed for Excellence.
+            </p>
+            <div class="flex space-x-8 text-[10px] uppercase tracking-widest text-white/20">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
